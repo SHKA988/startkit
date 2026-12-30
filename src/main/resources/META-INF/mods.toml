@@ -1,0 +1,30 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="starterkit"
+version="1.0.0"
+displayName="Starter Kit"
+description='''Gives each player a starter kit once when they first join a world: a random TaCZ pistol, 60 matching bullets, a leather chestplate, a wooden axe, 2 steaks, and a water bottle.'''
+
+[[dependencies.starterkit]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.starterkit]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.starterkit]]
+    modId="tacz"
+    mandatory=true
+    versionRange="[1.0.0,)"
+    ordering="AFTER"
+    side="BOTH"
